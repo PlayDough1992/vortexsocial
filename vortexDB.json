@@ -21,7 +21,13 @@
         "trimStart": 0
       },
       "likes": 0,
-      "comments": [],
+      "comments": [
+        {
+          "author": "@viewer",
+          "text": "Sweet",
+          "createdAt": 1796187393161
+        }
+      ],
       "createdAt": 1796187183221
     }
   ],
